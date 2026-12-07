@@ -1,16 +1,16 @@
 {
-  "run_date": "2026-11-30",
-  "run_time": "2026-11-30 19:26:08 UTC",
-  "previous": "2026-11-23",
+  "run_date": "2026-12-07",
+  "run_time": "2026-12-07 19:49:39 UTC",
+  "previous": "2026-11-30",
   "dl_windows": {
-    "dl_365": ["2025-11-29", "2026-11-28"],
-    "dl_prev365": ["2024-11-29", "2025-11-28"]
+    "dl_365": ["2025-12-06", "2026-12-05"],
+    "dl_prev365": ["2024-12-06", "2025-12-05"]
   },
   "n_packages": 177,
   "sources": {
     "cran_db": {
       "ok": true,
-      "secs": 1.6
+      "secs": 1.4
     },
     "cran_in": {
       "ok": true,
@@ -18,20 +18,20 @@
     },
     "ru_index": {
       "ok": true,
-      "secs": 31.2
+      "secs": 24.8
     },
     "ru_detail": {
       "ok": true,
-      "secs": 25.7,
+      "secs": 27.1,
       "formula_match": 1
     },
     "ru_sysdeps": {
       "ok": true,
-      "secs": 1.2
+      "secs": 0.9
     },
     "downloads": {
       "ok": true,
-      "secs": 9.4
+      "secs": 9.8
     },
     "github": {
       "ok": true,
@@ -52,6 +52,7 @@
       "rdatatable.r-universe.dev": 1,
       "rstudio.r-universe.dev": 1,
       "tidyverse.r-universe.dev": 1,
+      "jeroen.r-universe.dev": 1,
       "r-lib.r-universe.dev": 1,
       "tidymodels.r-universe.dev": 1,
       "igraph.r-universe.dev": 1,
@@ -64,9 +65,9 @@
       "ddsjoberg.r-universe.dev": 1,
       "easystats.r-universe.dev": 1,
       "harrelfe.r-universe.dev": 1,
-      "jeroen.r-universe.dev": 1,
       "mllg.r-universe.dev": 1,
       "daroczig.r-universe.dev": 1,
+      "duckdb.r-universe.dev": 1,
       "fastverse.r-universe.dev": 1,
       "rcppcore.r-universe.dev": 1,
       "janmarvin.r-universe.dev": 1,
@@ -78,7 +79,6 @@
       "gesistsa.r-universe.dev": 1,
       "trinker.r-universe.dev": 1,
       "klmr.r-universe.dev": 1,
-      "duckdb.r-universe.dev": 1,
       "posit-dev.r-universe.dev": 1,
       "eddelbuettel.r-universe.dev": 1,
       "yixuan.r-universe.dev": 1,
@@ -86,8 +86,8 @@
       "wlandau.r-universe.dev": 1,
       "wrathematics.r-universe.dev": 1,
       "fstpackage.r-universe.dev": 1,
-      "mayoverse.r-universe.dev": 1,
       "markstevenson1.r-universe.dev": 1,
+      "mayoverse.r-universe.dev": 1,
       "r-forge.r-universe.dev": 1,
       "juba.r-universe.dev": 1,
       "markfairbanks.r-universe.dev": 1,
