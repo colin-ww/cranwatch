@@ -1,16 +1,16 @@
 {
-  "run_date": "2026-12-07",
-  "run_time": "2026-12-07 19:49:39 UTC",
-  "previous": "2026-11-30",
+  "run_date": "2026-12-15",
+  "run_time": "2026-12-15 02:00:47 UTC",
+  "previous": "2026-12-07",
   "dl_windows": {
-    "dl_365": ["2025-12-06", "2026-12-05"],
-    "dl_prev365": ["2024-12-06", "2025-12-05"]
+    "dl_365": ["2025-12-14", "2026-12-13"],
+    "dl_prev365": ["2024-12-14", "2025-12-13"]
   },
   "n_packages": 177,
   "sources": {
     "cran_db": {
       "ok": true,
-      "secs": 1.4
+      "secs": 1.1
     },
     "cran_in": {
       "ok": true,
@@ -18,20 +18,20 @@
     },
     "ru_index": {
       "ok": true,
-      "secs": 24.8
+      "secs": 25
     },
     "ru_detail": {
       "ok": true,
-      "secs": 27.1,
+      "secs": 29.8,
       "formula_match": 1
     },
     "ru_sysdeps": {
       "ok": true,
-      "secs": 0.9
+      "secs": 1.3
     },
     "downloads": {
       "ok": true,
-      "secs": 9.8
+      "secs": 13.3
     },
     "github": {
       "ok": true,
@@ -54,17 +54,17 @@
       "tidyverse.r-universe.dev": 1,
       "jeroen.r-universe.dev": 1,
       "r-lib.r-universe.dev": 1,
-      "tidymodels.r-universe.dev": 1,
       "igraph.r-universe.dev": 1,
+      "tidymodels.r-universe.dev": 1,
       "apache.r-universe.dev": 1,
       "kassambara.r-universe.dev": 1,
-      "r-dbi.r-universe.dev": 1,
       "haozhu233.r-universe.dev": 1,
+      "r-dbi.r-universe.dev": 1,
       "sfirke.r-universe.dev": 1,
       "ycphs.r-universe.dev": 1,
       "ddsjoberg.r-universe.dev": 1,
-      "easystats.r-universe.dev": 1,
       "harrelfe.r-universe.dev": 1,
+      "easystats.r-universe.dev": 1,
       "mllg.r-universe.dev": 1,
       "daroczig.r-universe.dev": 1,
       "duckdb.r-universe.dev": 1,
@@ -96,14 +96,13 @@
       "dp-next.r-universe.dev": 1,
       "selkamand.r-universe.dev": 1,
       "miachol.r-universe.dev": 1,
+      "ddotta.r-universe.dev": 1,
       "thomasp85.r-universe.dev": 1,
       "alinamateikondylis.r-universe.dev": 1,
-      "ddotta.r-universe.dev": 1,
       "andrie.r-universe.dev": 1,
       "olivierbinette.r-universe.dev": 1,
       "daranzolin.r-universe.dev": 1,
       "gvelasq.r-universe.dev": 1,
-      "gabrielrvsc.r-universe.dev": 1,
       "jmping.r-universe.dev": 1,
       "cranlogs.r-pkg.org": 8,
       "api.github.com": 8
