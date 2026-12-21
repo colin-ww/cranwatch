@@ -1,10 +1,10 @@
 {
-  "run_date": "2026-12-15",
-  "run_time": "2026-12-15 02:00:47 UTC",
-  "previous": "2026-12-07",
+  "run_date": "2026-12-21",
+  "run_time": "2026-12-21 15:39:28 UTC",
+  "previous": "2026-12-15",
   "dl_windows": {
-    "dl_365": ["2025-12-14", "2026-12-13"],
-    "dl_prev365": ["2024-12-14", "2025-12-13"]
+    "dl_365": ["2025-12-20", "2026-12-19"],
+    "dl_prev365": ["2024-12-20", "2025-12-19"]
   },
   "n_packages": 177,
   "sources": {
@@ -14,24 +14,24 @@
     },
     "cran_in": {
       "ok": true,
-      "secs": 0.4
+      "secs": 0.3
     },
     "ru_index": {
       "ok": true,
-      "secs": 25
+      "secs": 40.6
     },
     "ru_detail": {
       "ok": true,
-      "secs": 29.8,
+      "secs": 24.9,
       "formula_match": 1
     },
     "ru_sysdeps": {
       "ok": true,
-      "secs": 1.3
+      "secs": 1.1
     },
     "downloads": {
       "ok": true,
-      "secs": 13.3
+      "secs": 13.9
     },
     "github": {
       "ok": true,
@@ -51,8 +51,8 @@
       "yihui.r-universe.dev": 1,
       "rdatatable.r-universe.dev": 1,
       "rstudio.r-universe.dev": 1,
-      "tidyverse.r-universe.dev": 1,
       "jeroen.r-universe.dev": 1,
+      "tidyverse.r-universe.dev": 1,
       "r-lib.r-universe.dev": 1,
       "igraph.r-universe.dev": 1,
       "tidymodels.r-universe.dev": 1,
@@ -68,8 +68,8 @@
       "mllg.r-universe.dev": 1,
       "daroczig.r-universe.dev": 1,
       "duckdb.r-universe.dev": 1,
-      "fastverse.r-universe.dev": 1,
       "rcppcore.r-universe.dev": 1,
+      "fastverse.r-universe.dev": 1,
       "janmarvin.r-universe.dev": 1,
       "ropensci.r-universe.dev": 1,
       "hadley.r-universe.dev": 1,
@@ -84,9 +84,9 @@
       "yixuan.r-universe.dev": 1,
       "gergness.r-universe.dev": 1,
       "wlandau.r-universe.dev": 1,
+      "markstevenson1.r-universe.dev": 1,
       "wrathematics.r-universe.dev": 1,
       "fstpackage.r-universe.dev": 1,
-      "markstevenson1.r-universe.dev": 1,
       "mayoverse.r-universe.dev": 1,
       "r-forge.r-universe.dev": 1,
       "juba.r-universe.dev": 1,
@@ -97,9 +97,9 @@
       "selkamand.r-universe.dev": 1,
       "miachol.r-universe.dev": 1,
       "ddotta.r-universe.dev": 1,
-      "thomasp85.r-universe.dev": 1,
       "alinamateikondylis.r-universe.dev": 1,
       "andrie.r-universe.dev": 1,
+      "thomasp85.r-universe.dev": 1,
       "olivierbinette.r-universe.dev": 1,
       "daranzolin.r-universe.dev": 1,
       "gvelasq.r-universe.dev": 1,
