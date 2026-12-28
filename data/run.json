@@ -1,37 +1,37 @@
 {
-  "run_date": "2026-12-21",
-  "run_time": "2026-12-21 15:39:28 UTC",
-  "previous": "2026-12-15",
+  "run_date": "2026-12-28",
+  "run_time": "2026-12-28 16:53:57 UTC",
+  "previous": "2026-12-21",
   "dl_windows": {
-    "dl_365": ["2025-12-20", "2026-12-19"],
-    "dl_prev365": ["2024-12-20", "2025-12-19"]
+    "dl_365": ["2025-12-27", "2026-12-26"],
+    "dl_prev365": ["2024-12-27", "2025-12-26"]
   },
   "n_packages": 177,
   "sources": {
     "cran_db": {
       "ok": true,
-      "secs": 1.1
+      "secs": 2.3
     },
     "cran_in": {
       "ok": true,
-      "secs": 0.3
+      "secs": 0.8
     },
     "ru_index": {
       "ok": true,
-      "secs": 40.6
+      "secs": 33.2
     },
     "ru_detail": {
       "ok": true,
-      "secs": 24.9,
+      "secs": 24.8,
       "formula_match": 1
     },
     "ru_sysdeps": {
       "ok": true,
-      "secs": 1.1
+      "secs": 0.9
     },
     "downloads": {
       "ok": true,
-      "secs": 13.9
+      "secs": 14.1
     },
     "github": {
       "ok": true,
@@ -62,8 +62,8 @@
       "r-dbi.r-universe.dev": 1,
       "sfirke.r-universe.dev": 1,
       "ycphs.r-universe.dev": 1,
-      "ddsjoberg.r-universe.dev": 1,
       "harrelfe.r-universe.dev": 1,
+      "ddsjoberg.r-universe.dev": 1,
       "easystats.r-universe.dev": 1,
       "mllg.r-universe.dev": 1,
       "daroczig.r-universe.dev": 1,
